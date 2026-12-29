@@ -70,10 +70,12 @@
       <div class="about-grid">
         <div>
           <p class="about-lead">I believe the best insights begin with a good question.</p>
-          <p class="about-copy">I'm Muendanyi Tshilidzi, a student at the University of Venda with an interest in quantitative modeling, financial analysis, and building reproducible research. I enjoy exploring data, testing ideas, and translating complex problems into clear solutions.</p>
+          <p class="about-copy">I'm Muendanyi Tshilidzi, a Computer Science and Mathematics student at the University of Venda, graduating in 2028, with an interest in quantitative modeling, financial analysis, and building reproducible research. I enjoy exploring data, testing ideas, and translating complex problems into clear solutions.</p>
         </div>
         <div class="about-details">
-          <div class="detail"><span>Education</span><span>University of Venda</span></div>
+          <div class="detail"><span>Degree</span><span>BSc Computer Science &amp; Mathematics</span></div>
+          <div class="detail"><span>University</span><span>University of Venda</span></div>
+          <div class="detail"><span>Graduating</span><span>2028 (expected)</span></div>
           <div class="detail"><span>Interests</span><span>Quantitative research &amp; data</span></div>
           <div class="detail"><span>Based in</span><span>South Africa</span></div>
           <div class="detail"><span>Approach</span><span>Learn, explore, improve</span></div>
@@ -92,11 +94,7 @@
             <div class="visual-top"><span>Research study / 01</span><span>JSE: NPN.JO</span></div>
             <div>
               <div class="visual-title">Beyond the<br /><em>bell curve.</em></div>
-              <svg class="chart" viewBox="0 0 440 120" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 105H440 M0 65H440 M0 25H440" fill="none" stroke="#ffffff" stroke-opacity=".12" />
-                <path class="line" pathLength="1" d="M0 91 L25 82 L45 88 L68 64 L91 73 L115 52 L136 66 L158 46 L178 60 L200 33 L221 53 L242 29 L266 45 L289 21 L309 42 L332 19 L354 32 L377 12 L398 27 L420 8 L440 16" fill="none" stroke="#d5f17e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-              <small>Decorative illustration, not market data</small>
+              <div class="headline-stat"><strong>8.46</strong><span>excess kurtosis in Naspers daily returns. A normal distribution has 0.</span></div>
             </div>
           </div>
           <div class="project-content">
@@ -112,14 +110,25 @@
               <summary>View key results</summary>
               <dl>
                 <dt>Annualized volatility</dt><dd>38.20%</dd>
-                <dt>Excess kurtosis</dt><dd>8.48</dd>
+                <dt>Excess kurtosis</dt><dd>8.46</dd>
                 <dt>Skewness</dt><dd>-0.0685</dd>
                 <dt>Jarque-Bera statistic</dt><dd>7,506.63</dd>
                 <dt>p-value</dt><dd>&lt; 0.001</dd>
               </dl>
             </details>
+            <a class="button button-light code-link" href="https://github.com/muendanyiT-23032942/stock-returns-fat-tails" target="_blank" rel="noopener">View code on GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </article>
+        <div class="figures">
+          <figure>
+            <a href="returns_vs_normal.png" target="_blank" rel="noopener"><img src="returns_vs_normal.png" width="1200" height="720" loading="lazy" alt="Histogram of Naspers daily log returns, more sharply peaked than the fitted normal curve" /></a>
+            <figcaption>Returns cluster more tightly in the centre than a normal curve predicts, with rare extreme moves.</figcaption>
+          </figure>
+          <figure>
+            <a href="qq_plot.png" target="_blank" rel="noopener"><img src="qq_plot.png" width="1200" height="1200" loading="lazy" alt="Q-Q plot where both tails of Naspers returns bend away from the normal reference line" /></a>
+            <figcaption>Both tails bend away from the normal reference line.</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -156,7 +165,7 @@
           <button type="button" data-filter="practice" aria-pressed="false">Practice</button>
         </div>
         <div class="skills-grid">
-          <article class="skill-card" data-group="code"><div class="skill-icon" aria-hidden="true">{ }</div><h3>Programming &amp; data</h3><p>Python, NumPy, SciPy, Pandas, Polars, SQL, DuckDB, and C++ fundamentals.</p></article>
+          <article class="skill-card" data-group="code"><div class="skill-icon" aria-hidden="true">{ }</div><h3>Programming &amp; data</h3><p>Python, Java, NumPy, SciPy, Pandas, Polars, SQL, DuckDB, and C++ fundamentals.</p></article>
           <article class="skill-card" data-group="math"><div class="skill-icon" aria-hidden="true">∑</div><h3>Mathematics &amp; research</h3><p>Probability, statistical inference, time-series analysis, and tail-risk modeling.</p></article>
           <article class="skill-card" data-group="practice"><div class="skill-icon" aria-hidden="true">↗</div><h3>Practical problem solving</h3><p>Empirical analysis, reproducible workflows, Git, and turning data into insight.</p></article>
         </div>
@@ -168,6 +177,11 @@
         <div class="eyebrow">The next chapter</div>
         <h2>Good things start with <span>a conversation.</span></h2>
         <p>I'm always interested in learning, sharing ideas, and exploring opportunities in data, mathematics, and technology.</p>
+                <div class="contact-links">
+                  <a class="button button-lime" href="mailto:tshilidzimuendanyi@gmail.com">tshilidzimuendanyi@gmail.com</a>
+                  <a class="button" href="https://www.linkedin.com/in/tshilidzi-muendanyi-926967388" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+                  <a class="button" href="https://github.com/muendanyiT-23032942" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
       </div>
     </section>
   </main>
