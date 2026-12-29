@@ -81,12 +81,11 @@ h1 span { color: #829b68; }
 .button-light:hover { background: var(--tint); }
 .hero-note { display: flex; align-items: center; gap: .7rem; margin-top: 3rem; color: var(--muted); font-size: .76rem; font-weight: 600; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: #8dbb53; box-shadow: 0 0 0 4px rgba(141, 187, 83, .25); animation: blink 2.4s ease infinite; }
-.portrait-wrap { position: relative; max-width: 450px; width: 100%; justify-self: end; padding: 0 0 1.5rem 1.5rem; animation: rise .9s .2s cubic-bezier(.2, .7, .2, 1) both; }
-.portrait-wrap::before { content: ""; position: absolute; inset: 1.5rem 1.5rem 0 0; border: 1px solid #8fa886; border-radius: 220px 220px 14px 14px; }
+.portrait-wrap { position: relative; max-width: 430px; width: 100%; justify-self: center; animation: rise .9s .2s cubic-bezier(.2, .7, .2, 1) both; }
 .portrait { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: 220px 220px 14px 14px; background: #e3e5dc; }
 .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
 .portrait-wrap:hover img { transform: scale(1.04); }
-.portrait-label { position: absolute; bottom: .25rem; left: 0; padding: .85rem 1.1rem; background: var(--lime); color: #172725; border-radius: 5px; font-size: .75rem; font-weight: 750; box-shadow: 0 10px 30px #1727251a; }
+.portrait-label { position: absolute; bottom: 1rem; left: 1rem; padding: .85rem 1.1rem; background: var(--lime); color: #172725; border-radius: 5px; font-size: .75rem; font-weight: 750; box-shadow: 0 10px 30px #1727251a; }
 .portrait-label span { display: block; font-size: .64rem; font-weight: 500; color: #3f5128; }
 
 .ticker { background: var(--dark); color: #c9d8c6; }
@@ -180,7 +179,7 @@ footer { border-top: 1px solid var(--line); }
   .js .nav-links { display: none; flex-direction: column; align-items: flex-start; }
   .js .nav-links.open { display: flex; padding-block: .8rem; animation: rise .3s ease both; }
   .hero, .project, .lab { grid-template-columns: minmax(0, 1fr); }
-  .portrait-wrap { max-width: 420px; justify-self: center; }
+  .portrait-wrap { max-width: 420px; }
   .section-head, .about-grid { display: block; }
   .section-intro { margin-top: 1.2rem; }
   .about-details { margin-top: 2.5rem; }
