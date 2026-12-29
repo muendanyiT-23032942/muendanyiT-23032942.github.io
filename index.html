@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Muendanyi Tshilidzi is a University of Venda student exploring quantitative research, mathematics, and data." />
+  <title>Muendanyi Tshilidzi | Portfolio</title>
+  <!-- Link preview for LinkedIn: these must match the published address -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Muendanyi Tshilidzi | Portfolio" />
+  <meta property="og:description" content="University of Venda student exploring quantitative research, mathematics, and data." />
+  <meta property="og:url" content="https://muendanyit-23032942.github.io/" />
+  <meta property="og:image" content="https://muendanyit-23032942.github.io/preview.jpg" />
+  <script>
+    // Runs before first paint so the saved theme does not flash
+    (() => {
+      let theme;
+      try { theme = localStorage.getItem('theme'); } catch { /* storage can be blocked */ }
+      document.documentElement.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer onload="document.documentElement.classList.add('js')"></script>
+</head>
+<body id="top">
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#top"><span class="brand-mark">MT.</span> Muendanyi T.</a>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Work</a>
+        <a href="#lab">Lab</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="icon-button" id="theme-toggle" type="button">☾ Dark</button>
+      <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div>
+        <div class="eyebrow">University of Venda student</div>
+        <h1 id="hero-title">Hi, I'm<br />Muendanyi <span>Tshilidzi.</span></h1>
+        <p class="role">I'm into <span class="role-word" id="role-word">quantitative research.</span></p>
+        <p class="hero-copy">Exploring the intersection of mathematics, data, and technology, and turning curiosity into meaningful insights, one problem at a time.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-light" href="#lab">Try the lab <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="dot" aria-hidden="true"></span> Based in South Africa</div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait"><img src="profile.jpg" alt="Muendanyi Tshilidzi standing in a black suit" /></div>
+        <div class="portrait-label">Always learning <span>Curiosity meets purpose.</span></div>
+      </div>
+    </section>
+
+    <div class="ticker">
+      <div class="ticker-inner wrap"><span>Quantitative research</span><span>Data &amp; analytics</span><span>Mathematics</span><span>Problem solving</span></div>
+    </div>
+
+    <section class="section wrap reveal" id="about">
+      <div class="section-head">
+        <div><span class="section-number">01 / THE INTRODUCTION</span><h2>A little about me.</h2></div>
+        <p class="section-intro">Curious by nature. Analytical by practice. Always ready to learn something new.</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p class="about-lead">I believe the best insights begin with a good question.</p>
+          <p class="about-copy">I'm Muendanyi Tshilidzi, a student at the University of Venda with an interest in quantitative modeling, financial analysis, and building reproducible research. I enjoy exploring data, testing ideas, and translating complex problems into clear solutions.</p>
+        </div>
+        <div class="about-details">
+          <div class="detail"><span>Education</span><span>University of Venda</span></div>
+          <div class="detail"><span>Interests</span><span>Quantitative research &amp; data</span></div>
+          <div class="detail"><span>Based in</span><span>South Africa</span></div>
+          <div class="detail"><span>Approach</span><span>Learn, explore, improve</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tinted" id="projects">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div><span class="section-number">02 / SELECTED WORK</span><h2>Ideas in action.</h2></div>
+          <p class="section-intro">A closer look at the questions, data, and methods behind my work.</p>
+        </div>
+        <article class="project">
+          <div class="project-visual">
+            <div class="visual-top"><span>Research study / 01</span><span>JSE: NPN.JO</span></div>
+            <div>
+              <div class="visual-title">Beyond the<br /><em>bell curve.</em></div>
+              <svg class="chart" viewBox="0 0 440 120" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 105H440 M0 65H440 M0 25H440" fill="none" stroke="#ffffff" stroke-opacity=".12" />
+                <path class="line" pathLength="1" d="M0 91 L25 82 L45 88 L68 64 L91 73 L115 52 L136 66 L158 46 L178 60 L200 33 L221 53 L242 29 L266 45 L289 21 L309 42 L332 19 L354 32 L377 12 L398 27 L420 8 L440 16" fill="none" stroke="#d5f17e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <small>Decorative illustration, not market data</small>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-index">Featured research</span>
+            <h3>Stock returns &amp; fat-tails analysis</h3>
+            <p>An exploration of Naspers daily log returns, testing whether they follow a normal distribution, with distribution and Q-Q diagnostic plots.</p>
+            <div class="tags"><span>Python</span><span>NumPy / SciPy</span><span>Statistical testing</span></div>
+            <div class="project-stats">
+              <div><strong data-count="10">10</strong><span class="label">years of data</span></div>
+              <div><strong data-count="2515">2,515</strong><span class="label">trading days</span></div>
+            </div>
+            <details>
+              <summary>View key results</summary>
+              <dl>
+                <dt>Annualized volatility</dt><dd>38.20%</dd>
+                <dt>Excess kurtosis</dt><dd>8.48</dd>
+                <dt>Skewness</dt><dd>-0.0685</dd>
+                <dt>Jarque-Bera statistic</dt><dd>7,506.63</dd>
+                <dt>p-value</dt><dd>&lt; 0.001</dd>
+              </dl>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap reveal" id="lab">
+      <div class="section-head">
+        <div><span class="section-number">03 / INTERACTIVE LAB</span><h2>See the fat tails.</h2></div>
+        <p class="section-intro">Drag the slider to compare a Student-t distribution with the normal curve, both with the same variance.</p>
+      </div>
+      <div class="lab">
+        <div>
+          <canvas id="distribution" role="img" aria-label="Density of a Student-t distribution compared with the standard normal"></canvas>
+          <div class="legend"><span>Student-t</span><span>Normal</span></div>
+        </div>
+        <div>
+          <label for="dof">Degrees of freedom <output id="dof-value">4.7</output></label>
+          <input id="dof" type="range" min="3" max="30" step="0.1" value="4.7" />
+          <div class="readout"><strong id="tail">–</strong><span>chance of a move beyond 4σ</span></div>
+          <div class="readout"><strong id="ratio">–</strong><span>as likely as under the normal curve</span></div>
+          <div class="readout"><strong id="kurtosis">–</strong><span>theoretical excess kurtosis</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tinted" id="skills">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div><span class="section-number">04 / THE TOOLKIT</span><h2>What I work with.</h2></div>
+          <p class="section-intro">A growing toolkit for asking better questions and finding useful answers.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Highlight skills">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="code" aria-pressed="false">Programming</button>
+          <button type="button" data-filter="math" aria-pressed="false">Mathematics</button>
+          <button type="button" data-filter="practice" aria-pressed="false">Practice</button>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card" data-group="code"><div class="skill-icon" aria-hidden="true">{ }</div><h3>Programming &amp; data</h3><p>Python, NumPy, SciPy, Pandas, Polars, SQL, DuckDB, and C++ fundamentals.</p></article>
+          <article class="skill-card" data-group="math"><div class="skill-icon" aria-hidden="true">∑</div><h3>Mathematics &amp; research</h3><p>Probability, statistical inference, time-series analysis, and tail-risk modeling.</p></article>
+          <article class="skill-card" data-group="practice"><div class="skill-icon" aria-hidden="true">↗</div><h3>Practical problem solving</h3><p>Empirical analysis, reproducible workflows, Git, and turning data into insight.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section wrap reveal" id="contact">
+      <div class="contact-box">
+        <div class="eyebrow">The next chapter</div>
+        <h2>Good things start with <span>a conversation.</span></h2>
+        <p>I'm always interested in learning, sharing ideas, and exploring opportunities in data, mathematics, and technology.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner wrap"><span>&copy; <span id="year">2026</span> Muendanyi Tshilidzi. Made with curiosity.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
